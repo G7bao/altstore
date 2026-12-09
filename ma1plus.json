@@ -163,11 +163,11 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.20.4",
-          "date": "2026-05-16T12:35:08Z",
-          "localizedDescription": "• Vulkan rendering improvements\n• Fixed compatibility with 20+ titles\n• Better touch control customization\n• Improved texture cache management\n• Performance optimizations for Apple Silicon",
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-          "size": 31124277,
+          "version": "2.0",
+          "date": "2026-12-09T13:58:58Z",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
           "minOSVersion": "13.0"
         }
       ],
@@ -235,11 +235,11 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "2.9.0",
-          "date": "2026-07-05T02:11:53Z",
-          "localizedDescription": "Thank you for all your feedback and contributions!\n> [!TIP]\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\nWhat's Changed\n• Added tweak options in default signing options.\n• Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\n• Fixed issue in the file enumeration logic, by using the path property instead of method.\n• Fixed credit links.\n• Fixed duplicate repository in recommended repositories.\nNew Contributors\n• @xiangfeidexiaohuo made their first contribution in https://github.com/claration/Feather/pull/634\n• @osageling made their first contribution in https://github.com/claration/Feather/pull/642\nFull Changelog: https://github.com/claration/Feather/compare/v2.8.2...v2.9.0",
-          "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-          "size": 14241853,
+          "version": "2.10.1",
+          "date": "2026-12-09T05:49:34Z",
+          "localizedDescription": "Thank you for all your feedback and contributions!\n> [!TIP]\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\nWhat's Changed\n• Added app update checker inside of library.\n• Added option to merge entitlements inside of signing options.\n• Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\n• Added Korean localization by @seomin0610 in #674\n• Added an alert before initiating a download via URL scheme.\n• Added minimum iOS information within app details by @Am1nCmd in #721\n• Added MikeBuildsApps as a default source.\n• Fixed Mac Catalyst importing issues by @Nyasami in #763\n• Fixed crash when checking certificate revocation.\n• Removed unused settings bundle.\nNew Contributors",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
           "minOSVersion": "15.0"
         }
       ],
