@@ -163,11 +163,11 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "2.0",
-          "date": "2026-12-09T13:58:58Z",
+          "version": "2.0.1",
+          "date": "2026-12-16T20:55:29Z",
           "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.",
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
-          "size": 20422762,
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+          "size": 20507061,
           "minOSVersion": "13.0"
         }
       ],
